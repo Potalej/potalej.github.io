@@ -12,6 +12,7 @@ title: "Postagens"
 
 ### Outros slides e afins
 
+- [Slides para o Dynamics Days Latin America and the Caribbean (dez/2026)](https://docs.google.com/presentation/d/17UomUgrtVVzco8g0bdH7WkeruvUmnyM9)
 - [Slides para o Seminário de Métodos Numéricos e Aplicações (set/2026)]({{ site.baseurl }}/arquivos/smn2026/smn2026.pdf)
 - [Slides para o Coloquinho da Pós (mar/2026)]({{ site.baseurl }}/arquivos/coloquinho2026/coloquinho.pdf)
 - [Slides para o Seminário de Métodos Numéricos e Aplicações (out/2025)]({{ site.baseurl }}/arquivos/smn2025.pdf)
